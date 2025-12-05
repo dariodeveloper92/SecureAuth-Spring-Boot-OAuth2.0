@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
 import java.security.Key;
 import java.util.Date;
 
+/**per creare e validare i token*/
 @Component
 public class JwtTokenProvider {
 
